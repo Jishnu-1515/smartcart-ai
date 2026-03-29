@@ -1,0 +1,131 @@
+/* ===== DASHBOARD ===== */
+.dashboard-bg {
+  background: url("/bg.mp4") no-repeat center center/cover;
+  min-height: 100vh;
+  color: white;
+}
+
+.dashboard {
+  min-height: 100vh;
+  padding: 40px;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* 🔥 FIXED */
+.nav-links {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.nav-links button {
+  background: #111;
+  color: white;
+  border: 1px solid #333;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* 🔥 FIXED */
+.nav-links button:hover {
+  background: #222;
+  border-color: #ff3c3c;
+}
+
+.title {
+  font-size: 28px;
+  margin-top: 20px;
+}
+/* NAVBAR CONTAINER */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 24px;
+  margin: 12px;
+
+  border-radius: 16px;
+
+  background: rgba(20, 20, 20, 0.6);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  color: #fff;
+}
+
+/* LEFT */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.logo {
+  width: 32px;
+  height: 32px;
+  background: #22c55e;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CENTER NAV */
+.nav-center {
+  display: flex;
+  gap: 8px;
+
+  background: rgba(255, 255, 255, 0.05);
+  padding: 6px;
+  border-radius: 999px;
+}
+
+/* NAV ITEMS */
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 8px 14px;
+  border-radius: 999px;
+
+  background: transparent;
+  border: none;
+  color: #aaa;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* HOVER */
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+/* ACTIVE TAB */
+.nav-item.active {
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+}
+
+/* RIGHT */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ccc;
+}
+
